@@ -1,4 +1,1 @@
-def add(a,b):
-    return a + b
-
-print("sum =", add(6,3))
+number = int(input("Enter a number:"))
